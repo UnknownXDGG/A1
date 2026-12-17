@@ -5,7 +5,7 @@ end
 
 local OasisUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Mold53/OasisUI/v1.9.1/dist/OasisUI.lua"))()
 
-local Window = OasisUI:CreateWindow({ Title = "Celestial Syndicate", Subtitle = "Universal", Folder = "Zero Mercy Hub" })
+local Window = OasisUI:CreateWindow({ Title = "Zero Mercy Hub", Subtitle = "ZxY_XD", Folder = "Zero Mercy Hub" })
 
 local Players          = game:GetService("Players")
 local RunService       = game:GetService("RunService")
@@ -269,31 +269,33 @@ local function BuildRanksCredit(window)
 		Callback = function() copyWithToast(discordLink, "Discord invite") end,
 	})
 
-	creditSection("Leadership 👑", "crown", "Left", "credit/leadership", {
-		{ "C R E A T O R",    "Universe_DaddyXD 👑" },
-		{ "O W N E R",        "Z M O W N E R_S H A F I ⭐" },
-		{ "O W N E R",        "Z M_Z E N E X 🔥" },
+	creditSection("Leadership", "crown", "Left", "credit/leadership", {
+		{ "C R E A T O R",    "Universe_DaddyXD" },
+		{ "O W N E R",        "ZMOWNER_SHAFI" },
+		{ "O W N E R",        "ZMOWNER_ZENEX" },
 	})
 
-	creditSection("Brother 👤", "user", "Left", "credit/brother", {
-		{ "B R O T H E R", "C S X_L U F F Y" },
+	creditSection("Brother", "user", "Left", "credit/brother", {
+		{ "B R O T H E R", "CSX_LUFFY" },
+	    { "B R O T H E R", "CSX_YAKUZA" },
+        { "B R O T H E R", "CSX_VICTOR" },
 	})
 
-	creditSection("Administrative 😈", "shield", "Right", "credit/admin", {
-		{ "Admin",                 "Z M_S A I F" },
-		{ "Admin",                 "Z M_KUMAIL" },
-		{ "Admin",                 "Z M_L U F F Y" },
-		{ "P R E S I D E N T",     "Z M_K A I S E R 💀" },
+	creditSection("Administrative", "shield", "Right", "credit/admin", {
+		{ "Admin",                 "ZM_SAIF" },
+		{ "Admin",                 "ZM_KUMAIL" },
+		{ "Admin",                 "ZM_LUFFY" },
+		{ "P R E S I D E N T",     "ZM_KAISER" },
 	})
 
-	creditSection("Leaders 💫", "star", "Right", "credit/leaders", {
-		{ "Leader",                "Z M_U M A I R" },
-		{ "Leader",                "Z M_A L P H A" },
-		{ "Leader",                "Z M_B R A N D" },
-		{ "Leader",                "Z M_S H I V" },
-		{ "Leader",                "Z M_B U N N Y" },
-		{ "Leader",                "Z M_T A L H A" },
-		{ "L A D Y  L E A D E R",  "Z M_J A N N A 😝" },
+	creditSection("Leaders", "star", "Right", "credit/leaders", {
+		{ "Leader",                "ZM_UMAIR" },
+		{ "Leader",                "ZM_ALPHA" },
+		{ "Leader",                "ZM_BRAND" },
+		{ "Leader",                "ZM_SHIV" },
+		{ "Leader",                "ZM_BUNNY" },
+		{ "Leader",                "ZM_TALHA" },
+		{ "Lady Leader",           "ZM_JANNA" },
 	})
 
 	task.spawn(loadBoard)
@@ -2260,4 +2262,4 @@ task.spawn(function()
 end)
 
 SyncOverlay()
-Notify("Celestial Syndicate", "Loaded ✓", "Success", 4)
+Notify("Zero Mercy Hub", "Loaded ✓", "Success", 4)
