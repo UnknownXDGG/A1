@@ -259,9 +259,9 @@ local function BuildRanksCredit(window)
 		return sec
 	end
 
-	local hubSec = creditTab:Section({ Title = "Z E R O  M E R C Y ⚡", Icon = "heart", Side = "Left", Id = "credit/main" })
+	local hubSec = creditTab:Section({ Title = "Z E R O  M E R C Y", Icon = "heart", Side = "Left", Id = "credit/main" })
 	hubSec:Label({ Text = "Hub", Value = "Zero Mercy — ZM New Update" })
-	hubSec:Label({ Text = "UI Library", Value = "OasisUI v" .. tostring(library.Version) })
+	hubSec:Label({ Text = "UI Library", Value = "CelestialUI v" .. tostring(library.Version) })
 	hubSec:Button({
 		Title = "Copy Discord invite",
 		Icon = "copy",
